@@ -54,7 +54,7 @@ Commands that the program uses in its workflow, for reference or manual usage:
     * --no-comments: removes comment metadata
     * --no-names: removes name metadata
     * -o: output location
-    * `gifsicle -O3 -j 4 --no-comments --no-names input.gif -o output.gif`
+    * `gifsicle -O3 -j4 --no-comments --no-names input.gif -o output.gif`
 
 * JPEGOptim JPG Compression
     * -q: quiet
