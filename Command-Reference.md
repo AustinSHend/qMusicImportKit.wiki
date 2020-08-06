@@ -71,4 +71,4 @@ Commands that the program uses in its workflow, for reference or manual usage:
     * -a: use additional alpha optimizations
     * -i0: force interlacing to be turned off
     * -t: number of threads (qMIK dynamically uses your system's thread count)
-    * `oxipng -o 6 --strip safe -t 4 input.png`
+    * `oxipng -o max --strip safe -a -i0 -t 4 input.png`
