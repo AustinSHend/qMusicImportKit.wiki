@@ -66,7 +66,9 @@ Commands that the program uses in its workflow, for reference or manual usage:
     * `jpegoptim -q --strip-com --strip-exif --strip-iptc --strip-xmp --all-progressive input.jpg`
 
 * OxiPNG PNG Compression
-    * -o 6: optimization level (highest/slowest)
+    * -o max: highest/slowest optimization level
     * --strip safe: strip all metadata that doesn't impact viewing of image
+    * -a: use additional alpha optimizations
+    * -i0: force interlacing to be turned off
     * -t: number of threads (qMIK dynamically uses your system's thread count)
     * `oxipng -o 6 --strip safe -t 4 input.png`
