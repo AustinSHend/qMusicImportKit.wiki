@@ -45,8 +45,7 @@ Commands that the program uses in its workflow, for reference or manual usage:
     * -a: calculates album gain
     * -k: prevents clipping
     * -s e: extra information calculation (Reference loudness and range)
-    * -d -5: decrease gain by 5dB in order to comply with EBU standards (-23.0 LUFS offset)
-    * `loudgain -a -k -s e -d -5 input1.flac input2.flac input3.flac`
+    * `loudgain -a -k -s e input1.flac input2.flac input3.flac`
 
 * Gifsicle GIF Compression
     * -O3: optimization level 3 (highest/slowest)
